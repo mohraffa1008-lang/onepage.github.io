@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1page design</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+        }
+        header ul {
+            list-style-type: none;
+            padding: 0;
+            text-align: center;
+        }
+        header ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        header ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        header ul li a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+        .cta-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007BFF;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .cta-button:hover {
+            background-color: #0056b3;
+        }
+
+        .aboutme {
+            background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0278501b?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover; 
+            padding: 100px;
+        }
+        .about-me h2 {
+            margin-bottom: 20px;
+        }
+
+        .saya {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#my-friend">My Friend</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#about-me">About Me</a></li>
+        </ul>
+    </header>
+    <main>
+
+        <section id="beranda" class="hero">
+            <div class="container">
+                <h2>Selamat Datang di Halaman Web Kami</h2>
+                <p>Ini adalah contoh halaman web sederhana dengan HTML dan CSS. Halaman ini dibuat untuk tujuan pembelajaran.</p>
+                <a href="http://www.google.com" class="cta-button">Lihat Layanan Kami</a>
+            </div>
+        </section>
+
+        <section id="about-me">
+            <div class="aboutme">
+                <h2 style="text-align: center;">About Me</h2>
+                <p style="text-align: center;">Rafa adalah orang aring yang sering buang buang waktu dan pemalas belum ada keinginan .</p>
+                <div class="saya">
+                <img src="foto rafa .jpg" alt="rafa">
+                </div>
+            </div>
+        </section>
+
+        <section id="my-friend">
+            <div class="container">
+                <h3>My Friends</h3>
+                <div class="layanan-list">
+                    <div class="layanan-item">
+                        <img src="Foto dafa.jpg" alt="Dafa">
+                        <ol>
+                            <li>Nama: Dafa Atalah</li>
+                            <li>Biasa sebelum masuk kelas biasa diluar melihat pemandangan pagi hari</li>
+                        </ol>
+                    </div>
+                    <div class="layanan-item">
+                        <img src="foto rafi afandi.jpg" alt="Rafi Afandi">
+                        <ol>
+                            <li>Nama: Rafi Afandi</li>
+                            <li>Teman Main,juga membantu kerja dalam  bentuk apapun</li> 
+                        </ol>            
+                    </div>
+                    <div class="layanan-item">
+                        <img src="foto egan.jpg" alt="Egan Aruna Ramadhan">
+                        <ol>
+                            <li>Nama: Egan Aruna Ramadhan</li>
+                            <li>Selalu Membantu Saya Bila Tidak Tahu, dan biasa dalam kelas bermain</li> 
+                        </ol>            
+                    </div>
+                </div>
+            </div>
+        </section>
+   <section>
+    <section id="Contact">
+        <div class="container">
+            <h2>Ini alamat yang dapat anda temukan di lokasi ini</h2>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0906458801696!2d106.66030397475089!3d-6.251786293736687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fbbb6039d0c7%3A0xe443cb23db99e231!2sJl.%20Rawa%20Kutuk%2C%20Kec.%20Serpong%20Utara%2C%20Kota%20Tangerang%20Selatan%2C%20Banten!5e0!3m2!1sen!2sid!4v1755049500855!5m2!1sen!2sid" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>        </div>
+    </section>
+   </section>
+    <footer>
+        <p>&copy; 2025 Rapa all right reserved.</p>
+    </footer>
+</body>
+</html>
